@@ -1,0 +1,13 @@
+.container {
+  display: inline-block;
+}
+
+.char,
+.word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.word {
+  white-space: nowrap;
+}

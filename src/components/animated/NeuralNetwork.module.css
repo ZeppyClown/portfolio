@@ -1,0 +1,23 @@
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 20px rgba(163, 26, 255, 0.3));
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 60px;
+  margin-top: var(--space-4);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
